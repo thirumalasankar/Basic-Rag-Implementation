@@ -1,0 +1,9 @@
+LangChain is a framework for building applications powered by large language models.
+
+RAG stands for Retrieval Augmented Generation. It combines document retrieval with LLM generation.
+
+Embeddings convert text into numerical vectors that represent semantic meaning.
+
+FAISS is a vector database library developed by Facebook for efficient similarity search.
+
+Transformers use attention mechanisms to process text efficiently.
